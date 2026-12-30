@@ -26,6 +26,7 @@ for m in st.session_state.messages:
         if m.get("trace"):
             with st.expander("工具调用过程"):
                 st.write(m["trace"])
+                if m.get("details"): st.write(m["details"])
 q=st.chat_input("请输入口腔健康问题")
 if q:
     st.session_state.messages.append({"role":"user","content":q})
@@ -39,12 +40,13 @@ if q:
             text=result["answer"]
         st.session_state.booking=result["intent"]=="appointment"
         if result["intent"] in ("knowledge","symptom","care"):
-            st.session_state.last_question=result.get("resolved_query",q).split("；追问：")[0]
+            st.session_state.last_question=result.get("resolved_query",q)[-600:]
         else:
             st.session_state.pop("last_question",None)
         st.session_state.messages.append({"role":"assistant","content":text,
-            "evidence":evidence,"trace":result["trace"]})
-        logging.info("intent=%s tools=%s evidence_count=%s",result["intent"],result["trace"],len(evidence))
+            "evidence":evidence,"trace":result["trace"],"details":result.get("details",{})})
+        logging.info("intent=%s tools=%s evidence=%s",result["intent"],result["trace"],
+                     [(e["id"],e["similarity"]) for e in evidence])
     except (RuntimeError, ValueError, OSError) as exc:
         st.session_state.messages.append({"role":"assistant","content":"检索暂不可用，请先运行 python build_kb.py。"})
         logging.warning("request failed: %s",type(exc).__name__)

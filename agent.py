@@ -10,11 +10,12 @@ def identify_intent(question):
     return "out_of_scope"
 
 def run(question, previous_question=None):
-    risk = check_safety(question)
-    if risk: return {"intent":"safety","answer":risk["answer"],"risk":risk["level"],"trace":["安全规则"],"evidence":[]}
     # 对简短追问补充上一轮问题，避免将预约等状态混入无关请求。
     if previous_question and len(question)<=12 and any(w in question for w in ["那","多久","怎么","这个","呢"]):
-        question = previous_question + "；追问：" + question
+        question = previous_question[-600:] + "；追问：" + question
+    # 追问合并后再次识别风险，例如先说脸肿，下一轮补充发烧。
+    risk = check_safety(question)
+    if risk: return {"intent":"safety","answer":risk["answer"],"risk":risk["level"],"trace":["安全规则"],"evidence":[]}
     intent = identify_intent(question)
     # 仅对口腔相关请求调用模型路由；安全检查始终先执行。
     selected=None
@@ -41,5 +42,6 @@ def run(question, previous_question=None):
     else:
         result=tools.search_knowledge(question); trace+=["知识检索"]
     return {"intent":intent,"resolved_query":question,"evidence":result["evidence"],"trace":trace,
+            "details":{k:result[k] for k in ("symptoms","duration","severity") if k in result},
             "answer":result.get("guidance","")}
 
