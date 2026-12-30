@@ -9,7 +9,7 @@ def identify_intent(question):
     if any(w in question for w in ["口腔","牙","洁牙","正畸","龋","牙龈"]): return "knowledge"
     return "out_of_scope"
 
-def run(question, previous_question=None):
+def run(question, previous_question=None, use_model_routing=True):
     # 对简短追问补充上一轮问题，避免将预约等状态混入无关请求。
     if previous_question and len(question)<=12 and any(w in question for w in ["那","多久","怎么","这个","呢"]):
         question = previous_question[-600:] + "；追问：" + question
@@ -19,7 +19,7 @@ def run(question, previous_question=None):
     intent = identify_intent(question)
     # 仅对口腔相关请求调用模型路由；安全检查始终先执行。
     selected=None
-    if intent in ("knowledge","symptom","appointment","care"):
+    if use_model_routing and intent in ("knowledge","symptom","appointment","care"):
         from llm import get_settings, choose_tool
         settings=get_settings()
         selected=choose_tool(question,settings) if settings.configured else None
