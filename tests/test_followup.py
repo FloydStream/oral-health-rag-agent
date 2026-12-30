@@ -18,3 +18,8 @@ class FollowupTests(unittest.TestCase):
     def test_symptom_details(self):
         result=run("牙痛三天了")
         self.assertEqual(result["details"]["duration"],"三天")
+    def test_cleaning_frequency_retrieves_cleaning_source(self):
+        from rag import search
+        hits=search("多久洗一次牙比较合适？")
+        self.assertTrue(hits)
+        self.assertIn("doc_035",[h["document_id"] for h in hits[:2]])

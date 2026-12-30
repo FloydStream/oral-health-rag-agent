@@ -123,11 +123,13 @@ def search(query, top_k=5, threshold=0.25):
     expanded = re.sub(r"洗.{0,3}牙", "洁牙", query)
     for word, synonym in [("洗牙","洁牙 洁治 牙结石"),("牙套","正畸 牙齿矫正"),("假牙","义齿"),("蛀牙","龋齿")]:
         if word in expanded: expanded += " " + synonym
+    if "洁牙" in expanded:
+        expanded += " 洁治 专业清洁 牙结石 口腔卫生师"
     q = model.encode([expanded])[0]
     records = json.loads((INDEX/"records.json").read_text(encoding="utf-8"))
     lookup = {r["id"]:r for r in records}
     backend = (INDEX/"backend.txt").read_text(encoding="utf-8")
-    candidate = min(max(top_k * 3, 12), len(records))
+    candidate = min(max(top_k * 3, 40), len(records))
     if backend == "chroma":
         import chromadb
         col = chromadb.PersistentClient(path=str(INDEX/"chroma")).get_collection("oral_health", embedding_function=None)
@@ -144,14 +146,25 @@ def search(query, top_k=5, threshold=0.25):
     def priority(pair):
         i, score = pair
         title = lookup[i]["title"]
-        bonus = sum(0.3 for key, names in topics
+        bonus = sum((0.6 if key == "洁牙" else 0.3) for key, names in topics
                     if key in expanded and any(n in title for n in names))
         return score + bonus
     scores.sort(key=priority, reverse=True)
     # 避免仅凭常见汉字产生无关匹配。
     stop = {"什么","怎么","可以","需要","是否","多少","一次","问题","相关","如何","注意","一般","比较","时候"}
     terms = {t for t in tokens(expanded) if len(t)>1 and t not in stop}
-    return [dict(lookup[i], similarity=round(s,4)) for i,s in scores
-            if s>=threshold and terms.intersection(tokens(lookup[i]["title"]+" "+lookup[i]["text"]))][:top_k]
+    matches = [dict(lookup[i], similarity=round(s,4)) for i,s in scores
+               if s>=threshold and terms.intersection(tokens(lookup[i]["title"]+" "+lookup[i]["text"]))]
+    # 对明确主题优先保留直接相关资料，避免将弱相关片段交给生成模型。
+    focus = ()
+    if "洁牙" in expanded:
+        focus = ("洁治", "专业清洁")
+    elif "牙龈" in expanded:
+        focus = ("牙龈", "龈炎", "牙周", "牙齿清洁", "口腔保健")
+    if focus:
+        focused = [m for m in matches if any(word in m["title"] for word in focus)]
+        if focused:
+            matches = focused
+    return matches[:top_k]
 
 
