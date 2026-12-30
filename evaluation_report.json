@@ -1,0 +1,331 @@
+{
+  "total": 30,
+  "hits": 27,
+  "hit_at_5": 0.9,
+  "results": [
+    {
+      "question": "牙龈刷牙出血怎么办",
+      "expected_document_id": "doc_027",
+      "hit": true,
+      "actual": [
+        "doc_031",
+        "doc_027",
+        "doc_012",
+        "doc_035",
+        "doc_009"
+      ]
+    },
+    {
+      "question": "每天刷牙几次",
+      "expected_document_id": "doc_013",
+      "hit": true,
+      "actual": [
+        "doc_013",
+        "doc_025",
+        "doc_035",
+        "doc_026",
+        "doc_036"
+      ]
+    },
+    {
+      "question": "牙线怎么用",
+      "expected_document_id": "doc_013",
+      "hit": true,
+      "actual": [
+        "doc_013",
+        "doc_025",
+        "doc_026"
+      ]
+    },
+    {
+      "question": "孩子什么时候开始刷牙",
+      "expected_document_id": "doc_014",
+      "hit": true,
+      "actual": [
+        "doc_014",
+        "doc_012",
+        "doc_025",
+        "doc_036",
+        "doc_035"
+      ]
+    },
+    {
+      "question": "洁牙多久一次",
+      "expected_document_id": "doc_035",
+      "hit": true,
+      "actual": [
+        "doc_013",
+        "doc_035",
+        "doc_025",
+        "doc_026",
+        "doc_031"
+      ]
+    },
+    {
+      "question": "牙套怎么清洁",
+      "expected_document_id": "doc_034",
+      "hit": true,
+      "actual": [
+        "doc_019",
+        "doc_034",
+        "doc_018",
+        "doc_004",
+        "doc_035"
+      ]
+    },
+    {
+      "question": "正畸要检查什么",
+      "expected_document_id": "doc_019",
+      "hit": true,
+      "actual": [
+        "doc_034",
+        "doc_019",
+        "doc_018",
+        "doc_035"
+      ]
+    },
+    {
+      "question": "牙齿有洞是不是蛀牙",
+      "expected_document_id": "doc_002",
+      "hit": true,
+      "actual": [
+        "doc_002",
+        "doc_030",
+        "doc_017",
+        "doc_015",
+        "doc_010"
+      ]
+    },
+    {
+      "question": "冷热刺激牙齿敏感",
+      "expected_document_id": "doc_002",
+      "hit": true,
+      "actual": [
+        "doc_002",
+        "doc_030",
+        "doc_017",
+        "doc_013",
+        "doc_018"
+      ]
+    },
+    {
+      "question": "牙痛严重怎么办",
+      "expected_document_id": "doc_007",
+      "hit": true,
+      "actual": [
+        "doc_007",
+        "doc_010"
+      ]
+    },
+    {
+      "question": "脸肿发烧牙痛",
+      "expected_document_id": "doc_001",
+      "hit": false,
+      "actual": [
+        "doc_007",
+        "doc_010"
+      ]
+    },
+    {
+      "question": "牙齿撞掉了",
+      "expected_document_id": "doc_016",
+      "hit": false,
+      "actual": [
+        "doc_004",
+        "doc_017",
+        "doc_019",
+        "doc_015",
+        "doc_032"
+      ]
+    },
+    {
+      "question": "口腔溃疡不愈合",
+      "expected_document_id": "doc_009",
+      "hit": true,
+      "actual": [
+        "doc_009",
+        "doc_022",
+        "doc_008",
+        "doc_027",
+        "doc_004"
+      ]
+    },
+    {
+      "question": "嘴里白斑怎么办",
+      "expected_document_id": "doc_006",
+      "hit": true,
+      "actual": [
+        "doc_006",
+        "doc_005",
+        "doc_008",
+        "doc_022"
+      ]
+    },
+    {
+      "question": "口腔癌有哪些警示症状",
+      "expected_document_id": "doc_022",
+      "hit": true,
+      "actual": [
+        "doc_022",
+        "doc_009",
+        "doc_002",
+        "doc_021",
+        "doc_005"
+      ]
+    },
+    {
+      "question": "嘴巴总是很干",
+      "expected_document_id": "doc_023",
+      "hit": false,
+      "actual": []
+    },
+    {
+      "question": "口臭怎么清洁",
+      "expected_document_id": "doc_024",
+      "hit": true,
+      "actual": [
+        "doc_024",
+        "doc_031",
+        "doc_026",
+        "doc_013",
+        "doc_033"
+      ]
+    },
+    {
+      "question": "晚上磨牙牙齿磨损",
+      "expected_document_id": "doc_017",
+      "hit": true,
+      "actual": [
+        "doc_017",
+        "doc_004",
+        "doc_015",
+        "doc_031",
+        "doc_013"
+      ]
+    },
+    {
+      "question": "智齿不疼需要拔吗",
+      "expected_document_id": "doc_021",
+      "hit": true,
+      "actual": [
+        "doc_021"
+      ]
+    },
+    {
+      "question": "张嘴下巴关节疼",
+      "expected_document_id": "doc_011",
+      "hit": true,
+      "actual": [
+        "doc_011"
+      ]
+    },
+    {
+      "question": "什么是根管治疗",
+      "expected_document_id": "doc_010",
+      "hit": true,
+      "actual": [
+        "doc_010",
+        "doc_003"
+      ]
+    },
+    {
+      "question": "牙冠有什么作用",
+      "expected_document_id": "doc_015",
+      "hit": true,
+      "actual": [
+        "doc_015"
+      ]
+    },
+    {
+      "question": "假牙怎么清洁",
+      "expected_document_id": "doc_004",
+      "hit": true,
+      "actual": [
+        "doc_004",
+        "doc_019",
+        "doc_031",
+        "doc_013",
+        "doc_012"
+      ]
+    },
+    {
+      "question": "牙科检查流程",
+      "expected_document_id": "doc_020",
+      "hit": true,
+      "actual": [
+        "doc_020",
+        "doc_003",
+        "doc_024",
+        "doc_035",
+        "doc_034"
+      ]
+    },
+    {
+      "question": "少吃糖能预防龋齿吗",
+      "expected_document_id": "doc_030",
+      "hit": true,
+      "actual": [
+        "doc_030",
+        "doc_002"
+      ]
+    },
+    {
+      "question": "口腔健康有哪些风险因素",
+      "expected_document_id": "doc_029",
+      "hit": true,
+      "actual": [
+        "doc_029",
+        "doc_028",
+        "doc_033",
+        "doc_012",
+        "doc_023"
+      ]
+    },
+    {
+      "question": "刷牙后牙龈出血",
+      "expected_document_id": "doc_031",
+      "hit": true,
+      "actual": [
+        "doc_031",
+        "doc_027",
+        "doc_012",
+        "doc_035",
+        "doc_009"
+      ]
+    },
+    {
+      "question": "青少年用牙线",
+      "expected_document_id": "doc_026",
+      "hit": true,
+      "actual": [
+        "doc_026",
+        "doc_013",
+        "doc_025"
+      ]
+    },
+    {
+      "question": "口腔健康行动方案",
+      "expected_document_id": "doc_028",
+      "hit": true,
+      "actual": [
+        "doc_028",
+        "doc_029",
+        "doc_026",
+        "doc_033",
+        "doc_036"
+      ]
+    },
+    {
+      "question": "牙齿美白要注意什么",
+      "expected_document_id": "doc_032",
+      "hit": true,
+      "actual": [
+        "doc_032",
+        "doc_004",
+        "doc_019",
+        "doc_026",
+        "doc_016"
+      ]
+    }
+  ]
+}

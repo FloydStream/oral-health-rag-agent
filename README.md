@@ -1,33 +1,59 @@
 # 智能口腔健康咨询助手
 
-本科课程设计，项目成员刘彦希。采用 Streamlit、RAG 和 Python 工具调用，按六天计划开发。
+项目成员：刘彦希。面向本科课程演示的口腔健康科普与就医指引应用。
 
-## 当前阶段
+## 功能
 
-第一天基础页面和模型 API 接入。知识库、Agent 和 Docker 将在对应阶段实现。当前页面仅用于连接测试，不提供医疗诊断。
+- 36 篇公开资料的中文摘要及来源链接，108 条关联 FAQ
+- 本地 TF-IDF / LSA 文本向量模型，ChromaDB 向量检索
+- 知识问答、症状咨询、日常护理、洁牙和正畸模拟预约
+- Python 工具路由，配置兼容模型后使用 Function Calling
+- 安全关键词规则、来源展示、会话记录及工具调用状态
+
+本项目仅用于健康科普与就医指引，不提供诊断、处方或真实挂号。关键词规则可能漏判复杂情况。
 
 ## 本地运行
-
-在项目目录执行 PowerShell 命令。
 
 ~~~powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env
+.\.venv\Scripts\python.exe build_kb.py
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ~~~
 
-编辑 .env，填写模型服务提供的 LLM_API_KEY、LLM_BASE_URL 和 LLM_MODEL。API 地址使用兼容聊天补全接口的基础地址。密钥不要提交到 Git。
+在 .env 中配置 LLM_API_KEY、LLM_BASE_URL、LLM_MODEL。基础地址应支持 /chat/completions。密钥不提交到仓库。配置模型后，问题及必要证据会发送至所选模型服务。未配置时使用明确标注的离线资料摘要。
+
+## 知识库
+
+data/sources.json 保存资料名称、机构、链接、章节及中文摘要。data/documents 保存用于解析的文本。摘要不代表原文全文。build_kb.py 清洗去重、切分并训练本地 LSA 模型，向量和来源保存在 index。安装 ChromaDB 时使用 Chroma，否则使用 SQLite 向量存储。更新资料后重新建库。
+
+## Docker
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
-.\.venv\Scripts\python.exe -m pytest -q
+docker compose up -d --build
 ~~~
 
-浏览器默认访问 http://localhost:8501 。没有有效配置时页面会提示，无法验证真实模型调用。
+访问 http://localhost:8501 。容器首次启动构建索引。Docker Desktop 的镜像存储位置取决于其配置。
 
-## 文档
+## 测试与评估
 
-- [需求说明书](docs/需求说明书.docx)
-- [设计说明书](docs/设计说明书.docx)
-- [项目计划](docs/项目计划.xlsx)
+~~~powershell
+python build_kb.py
+python -m unittest discover -s tests -v
+python evaluate.py
+~~~
+
+evaluate.py 使用 tests/cases.json 中的 30 条问题统计 Hit@5，并生成 evaluation_report.json。当前本地 SQLite 向量检索实测 27/30，90.0%。此结果来自自建测试集。回答可用率仍需人工审核，真实模型调用需有效 API 配置。
+
+## 项目结构
+
+- app.py：Streamlit 页面和模拟预约
+- agent.py、tools.py：意图识别和工具调用
+- rag.py、build_kb.py：文本向量化、索引与检索
+- safety.py、answer.py：安全规则和回答校验
+- llm.py：模型 API 与 Function Calling
+- data/：资料、来源和 FAQ
+- tests/：测试与评估问题
+- docs/：需求说明书、设计说明书和项目计划
 

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "doc_001",
+    "title": "牙源性脓肿",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/dental-abscess/",
+    "section": "Symptoms of a dental abscess",
+    "summary": "牙齿或牙龈感染可能形成脓肿，需要尽快由牙医处理。明显肿胀伴呼吸或吞咽困难时应立即寻求急诊帮助。"
+  },
+  {
+    "id": "doc_002",
+    "title": "龋齿",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/tooth-decay/",
+    "section": "Preventing tooth decay",
+    "summary": "含糖饮食和口腔清洁不足与龋齿有关。早期可能没有明显症状，发现牙洞或冷热敏感应预约口腔检查。"
+  },
+  {
+    "id": "doc_003",
+    "title": "牙科治疗概览",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+    "section": "Root canal treatment",
+    "summary": "牙科检查后，医生会根据口腔状况讨论不同处理选择。牙齿折断或脱落时应及时联系牙科机构。"
+  },
+  {
+    "id": "doc_004",
+    "title": "义齿",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/dentures/",
+    "section": "Dentures (false teeth)",
+    "summary": "义齿用于替代缺失牙齿。佩戴不合适或出现磨痛时应咨询牙医调整，日常需要清洁义齿和口腔。"
+  },
+  {
+    "id": "doc_005",
+    "title": "扁平苔藓",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/Lichen-planus/",
+    "section": "Symptoms of lichen planus",
+    "summary": "扁平苔藓可累及口腔并出现白色纹路等表现。口腔白斑有多种可能原因，需由专业人员检查。"
+  },
+  {
+    "id": "doc_006",
+    "title": "口腔白斑",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/leukoplakia/",
+    "section": "Non-urgent advice: See a dentist or GP if:",
+    "summary": "口腔内持续存在的白斑需要专业评估。不能仅凭照片或文字判断性质，建议预约牙医或医生检查。"
+  },
+  {
+    "id": "doc_007",
+    "title": "牙痛",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/symptoms/toothache/",
+    "section": "Immediate action required: Go to A&E if you have toothache and:",
+    "summary": "牙痛可能有多种原因，持续或严重疼痛应联系牙医。面部肿胀影响呼吸或吞咽时需要紧急就医。"
+  },
+  {
+    "id": "doc_008",
+    "title": "口腔念珠菌感染",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+    "section": "Symptoms of oral thrush",
+    "summary": "口腔白斑、发红或疼痛可能有不同原因。出现持续不适时应咨询医生，免疫功能受影响的人尤其需要专业评估。"
+  },
+  {
+    "id": "doc_009",
+    "title": "口腔溃疡",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+    "section": "Non-urgent advice: See a dentist or GP if your mouth ulcer:",
+    "summary": "口腔溃疡常引起局部疼痛。持续数周不愈、变大或出现异常出血时应就医检查。"
+  },
+  {
+    "id": "doc_010",
+    "title": "根管治疗介绍",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/",
+    "section": "Root canal treatment",
+    "summary": "根管治疗用于处理牙齿内部的感染。是否适合需要牙医检查评估，不能仅凭牙痛自行决定。"
+  },
+  {
+    "id": "doc_011",
+    "title": "颞下颌关节问题",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "section": "Symptoms of temporomandibular disorder (TMD)",
+    "summary": "颌关节和咀嚼肌问题可能伴张口疼痛、弹响或活动受限。持续影响进食或张口时应寻求专业评估。"
+  },
+  {
+    "id": "doc_012",
+    "title": "牙齿牙龈日常护理",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/take-care-of-your-teeth-and-gums/",
+    "section": "Clean between your teeth",
+    "summary": "日常护理包括使用含氟牙膏刷牙、清洁牙缝及定期检查。减少含糖饮食和避免吸烟有助于维护口腔健康。"
+  },
+  {
+    "id": "doc_013",
+    "title": "牙齿清洁方法",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+    "section": "How to brush your teeth",
+    "summary": "每天刷牙两次，每次约两分钟，清洁牙齿内外侧和咀嚼面。牙线沿牙面轻柔清洁，牙间刷应选择合适大小。"
+  },
+  {
+    "id": "doc_014",
+    "title": "儿童牙齿护理",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/",
+    "section": "Toothbrushing tips",
+    "summary": "乳牙萌出后应开始清洁。儿童需要家长协助或监督刷牙，牙膏用量应与年龄相适应。"
+  },
+  {
+    "id": "doc_015",
+    "title": "牙冠介绍",
+    "publisher": "Leeds Teaching Hospitals",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/crowns/",
+    "section": "What is a crown?",
+    "summary": "牙冠可用于覆盖和保护受损牙齿。是否适合由牙医评估牙齿状况后决定。"
+  },
+  {
+    "id": "doc_016",
+    "title": "牙齿脱落外伤",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+    "section": "What to do if a tooth has been knocked out",
+    "summary": "牙齿因外伤脱落应立即联系牙科机构。乳牙和恒牙处理不同，不应自行将脱落乳牙放回。"
+  },
+  {
+    "id": "doc_017",
+    "title": "磨牙",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/symptoms/teeth-grinding/",
+    "section": "Causes of teeth grinding",
+    "summary": "磨牙或紧咬牙可能与牙齿磨耗和下颌不适有关。牙齿受损或伴疼痛时应请牙医检查。"
+  },
+  {
+    "id": "doc_018",
+    "title": "口腔检查间隔",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/",
+    "section": "How often should I have a dental check-up?",
+    "summary": "口腔复查间隔取决于牙齿和牙龈状况及未来风险。检查时间应与牙医商定，不能把复查间隔等同于洁牙周期。"
+  },
+  {
+    "id": "doc_019",
+    "title": "牙齿矫正",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/braces/",
+    "section": "Braces",
+    "summary": "牙套可用于调整牙齿排列。正畸前需要专业评估，佩戴期间应注意清洁牙齿和牙套并按约复查。"
+  },
+  {
+    "id": "doc_020",
+    "title": "牙科就诊流程",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/nhs-services/dentists/what-happens-when-you-visit-the-dentist/",
+    "section": "What happens at a dental appointment",
+    "summary": "牙科就诊通常包含口腔检查和问题讨论。医生根据检查情况介绍后续选择，患者可以提出疑问。"
+  },
+  {
+    "id": "doc_021",
+    "title": "智齿处理",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/",
+    "section": "Why wisdom teeth might need to be removed",
+    "summary": "智齿萌出空间不足可能引起不适。是否需要拔除取决于检查结果和是否存在问题，无症状智齿也可能只需观察。"
+  },
+  {
+    "id": "doc_022",
+    "title": "口腔癌警示症状",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/",
+    "section": "Symptoms of mouth cancer",
+    "summary": "口腔持续不愈的溃疡、肿块或红白斑应接受专业检查。这些表现不能单独用于判断是否患癌。"
+  },
+  {
+    "id": "doc_023",
+    "title": "口干",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/symptoms/dry-mouth/",
+    "section": "Causes of a dry mouth",
+    "summary": "口干可能与饮水不足、张口呼吸等因素相关。持续口干或影响进食时应咨询医生或牙医。"
+  },
+  {
+    "id": "doc_024",
+    "title": "口臭",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/symptoms/bad-breath/",
+    "section": "Bad breath",
+    "summary": "清洁牙齿、牙缝和舌面有助于减少口腔异味。口臭持续存在时可以预约牙科检查。"
+  },
+  {
+    "id": "doc_025",
+    "title": "全生命周期口腔保健核心信息",
+    "publisher": "国家卫生健康委",
+    "url": "https://www.nhc.gov.cn/ylyjs/gzdt/202409/fb0739ef18ae42329bac79154355fdf8/files/1733882287580_93496.pdf",
+    "section": "二、有效清洁口腔卫生",
+    "summary": "口腔保健贯穿各年龄阶段。每天使用含氟牙膏刷牙，并结合牙线或牙间刷清洁牙缝，定期进行口腔检查。"
+  },
+  {
+    "id": "doc_026",
+    "title": "青少年口腔健康核心信息",
+    "publisher": "国家卫生健康委",
+    "url": "https://www.nhc.gov.cn/cms-search/downFiles/07df688067004e1d9a0941ff154bf7be.pdf",
+    "section": "一、养成良好的刷牙习惯",
+    "summary": "青少年应养成早晚刷牙习惯，注意清洁牙龈边缘和牙齿各个表面。可学习使用牙线清洁牙缝，减少频繁摄入高糖食品。"
+  },
+  {
+    "id": "doc_027",
+    "title": "菌斑性龈炎诊疗指南",
+    "publisher": "国家卫生健康委",
+    "url": "https://www.nhc.gov.cn/wjw/c100378/202210/db6de17358944c8b9b270d1412d9bf62/files/1732871384457_77245.pdf",
+    "section": "菌斑性龈炎诊疗指南（正文）",
+    "summary": "菌斑积累可引起牙龈炎症，刷牙或咬东西时可能出血。反复出血需要口腔检查以判断原因。"
+  },
+  {
+    "id": "doc_028",
+    "title": "健康口腔行动方案（2019—2025年）",
+    "publisher": "中国政府网",
+    "url": "https://www.gov.cn/xinwen/2019-02/16/content_5366239.htm",
+    "section": "健康口腔行动方案（正文）",
+    "summary": "行动方案强调口腔健康教育、预防和服务能力建设。居民可以通过学习清洁知识和定期检查提高口腔健康意识。"
+  },
+  {
+    "id": "doc_029",
+    "title": "WHO 口腔健康",
+    "publisher": "WHO",
+    "url": "https://www.who.int/health-topics/oral-health",
+    "section": "Oral diseases and conditions",
+    "summary": "口腔健康与进食、说话和日常生活有关。高游离糖饮食、烟草和酒精是需要关注的共同风险因素。"
+  },
+  {
+    "id": "doc_030",
+    "title": "糖与龋齿",
+    "publisher": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries",
+    "section": "Sugars and dental caries",
+    "summary": "口腔菌斑中的细菌利用游离糖产生酸，长期可损伤牙齿。减少游离糖摄入有助于龋齿预防。"
+  },
+  {
+    "id": "doc_031",
+    "title": "牙龈疾病",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/gum-disease/",
+    "section": "Symptoms of gum disease / Preventing gum disease",
+    "summary": "牙龈出血、红肿或口臭可能与牙龈问题有关。每天清洁牙齿及牙缝，持续出血应咨询牙医。"
+  },
+  {
+    "id": "doc_032",
+    "title": "牙齿美白",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+    "section": "What teeth whitening is for / Where to get teeth whitening",
+    "summary": "美白前需要检查牙齿和牙龈健康情况。自行使用不合适的美白产品可能损伤口腔，应咨询牙科专业人员。"
+  },
+  {
+    "id": "doc_033",
+    "title": "2025 年全国爱牙日核心信息",
+    "publisher": "国家卫生健康委",
+    "url": "https://www.nhc.gov.cn/ylyjs/zcwj/202509/b9275391bd8349e6bf5ebc9667b24ab8/files/2025%E5%B9%B4%E2%80%9C%E5%85%A8%E5%9B%BD%E7%88%B1%E7%89%99%E6%97%A5%E2%80%9D%E6%A0%B8%E5%BF%83%E4%BF%A1%E6%81%AF.pdf",
+    "section": "一、科学膳食，促进口腔健康与全身健康",
+    "summary": "减少游离糖摄入及频率有助于口腔健康。早晚刷牙、清洁牙缝和定期检查是日常保健的重要内容。"
+  },
+  {
+    "id": "doc_034",
+    "title": "口腔卫生与正畸",
+    "publisher": "Nottingham University Hospitals",
+    "url": "https://www.nuh.nhs.uk/orthodontics-oral-hygiene/",
+    "section": "Plaque / Cleaning products available",
+    "summary": "正畸期间牙套周围容易积聚菌斑，应认真清洁牙齿和牙套。继续接受常规牙科检查，牙套松动时联系正畸医生。"
+  },
+  {
+    "id": "doc_035",
+    "title": "牙科洁治与口腔卫生师就诊",
+    "publisher": "Dorset County Hospital NHS Foundation Trust",
+    "url": "https://dchft.nhs.uk/leaflets/your-visit-to-the-dental-hygienist/",
+    "section": "Why do I need to visit the dental hygienist? / What will the dental hygienist do?",
+    "summary": "口腔卫生师可帮助清洁牙齿和牙龈，去除积累的菌斑和牙结石，并指导日常刷牙。洁治安排应根据口腔检查和专业人员建议确定，不能替代每天的清洁。"
+  },
+  {
+    "id": "doc_036",
+    "title": "牙周健康与专业清洁",
+    "publisher": "Kent Community Health NHS Foundation Trust",
+    "url": "https://www.kentcht.nhs.uk/leaflet/gum-periodontal-disease/",
+    "section": "What is gum disease?",
+    "summary": "牙菌斑长期积累可变硬形成牙结石，普通牙刷难以清除。牙医或口腔卫生专业人员可以评估并进行专业清洁。洁治后仍需坚持刷牙和牙缝清洁。"
+  }
+]

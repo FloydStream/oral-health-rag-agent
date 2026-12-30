@@ -1,0 +1,758 @@
+[
+  {
+    "id": "faq_001",
+    "question": "牙源性脓肿是什么情况",
+    "answer": "牙齿或牙龈感染可能形成脓肿，需要尽快由牙医处理。明显肿胀伴呼吸或吞咽困难时应立即寻求急诊帮助。",
+    "source_id": "doc_001",
+    "url": "https://www.nhs.uk/conditions/dental-abscess/"
+  },
+  {
+    "id": "faq_002",
+    "question": "牙龈脓肿需要尽快就医吗",
+    "answer": "牙齿或牙龈感染可能形成脓肿，需要尽快由牙医处理。明显肿胀伴呼吸或吞咽困难时应立即寻求急诊帮助。",
+    "source_id": "doc_001",
+    "url": "https://www.nhs.uk/conditions/dental-abscess/"
+  },
+  {
+    "id": "faq_003",
+    "question": "牙肿伴吞咽困难怎么办",
+    "answer": "牙齿或牙龈感染可能形成脓肿，需要尽快由牙医处理。明显肿胀伴呼吸或吞咽困难时应立即寻求急诊帮助。",
+    "source_id": "doc_001",
+    "url": "https://www.nhs.uk/conditions/dental-abscess/"
+  },
+  {
+    "id": "faq_004",
+    "question": "蛀牙早期会疼吗",
+    "answer": "含糖饮食和口腔清洁不足与龋齿有关。早期可能没有明显症状，发现牙洞或冷热敏感应预约口腔检查。",
+    "source_id": "doc_002",
+    "url": "https://www.nhs.uk/conditions/tooth-decay/"
+  },
+  {
+    "id": "faq_005",
+    "question": "牙上有洞要检查吗",
+    "answer": "含糖饮食和口腔清洁不足与龋齿有关。早期可能没有明显症状，发现牙洞或冷热敏感应预约口腔检查。",
+    "source_id": "doc_002",
+    "url": "https://www.nhs.uk/conditions/tooth-decay/"
+  },
+  {
+    "id": "faq_006",
+    "question": "龋齿和甜食有什么关系",
+    "answer": "含糖饮食和口腔清洁不足与龋齿有关。早期可能没有明显症状，发现牙洞或冷热敏感应预约口腔检查。",
+    "source_id": "doc_002",
+    "url": "https://www.nhs.uk/conditions/tooth-decay/"
+  },
+  {
+    "id": "faq_007",
+    "question": "牙科检查后如何了解处理选择",
+    "answer": "牙科检查后，医生会根据口腔状况讨论不同处理选择。牙齿折断或脱落时应及时联系牙科机构。",
+    "source_id": "doc_003",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/"
+  },
+  {
+    "id": "faq_008",
+    "question": "牙齿断了应该联系谁",
+    "answer": "牙科检查后，医生会根据口腔状况讨论不同处理选择。牙齿折断或脱落时应及时联系牙科机构。",
+    "source_id": "doc_003",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/"
+  },
+  {
+    "id": "faq_009",
+    "question": "牙科治疗为什么要先检查",
+    "answer": "牙科检查后，医生会根据口腔状况讨论不同处理选择。牙齿折断或脱落时应及时联系牙科机构。",
+    "source_id": "doc_003",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/"
+  },
+  {
+    "id": "faq_010",
+    "question": "活动假牙怎么维护",
+    "answer": "义齿用于替代缺失牙齿。佩戴不合适或出现磨痛时应咨询牙医调整，日常需要清洁义齿和口腔。",
+    "source_id": "doc_004",
+    "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+  },
+  {
+    "id": "faq_011",
+    "question": "假牙磨嘴怎么办",
+    "answer": "义齿用于替代缺失牙齿。佩戴不合适或出现磨痛时应咨询牙医调整，日常需要清洁义齿和口腔。",
+    "source_id": "doc_004",
+    "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+  },
+  {
+    "id": "faq_012",
+    "question": "义齿主要有什么作用",
+    "answer": "义齿用于替代缺失牙齿。佩戴不合适或出现磨痛时应咨询牙医调整，日常需要清洁义齿和口腔。",
+    "source_id": "doc_004",
+    "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+  },
+  {
+    "id": "faq_013",
+    "question": "口腔白色纹路需要检查吗",
+    "answer": "扁平苔藓可累及口腔并出现白色纹路等表现。口腔白斑有多种可能原因，需由专业人员检查。",
+    "source_id": "doc_005",
+    "url": "https://www.nhs.uk/conditions/Lichen-planus/"
+  },
+  {
+    "id": "faq_014",
+    "question": "口腔扁平苔藓是什么",
+    "answer": "扁平苔藓可累及口腔并出现白色纹路等表现。口腔白斑有多种可能原因，需由专业人员检查。",
+    "source_id": "doc_005",
+    "url": "https://www.nhs.uk/conditions/Lichen-planus/"
+  },
+  {
+    "id": "faq_015",
+    "question": "白色纹路能直接判断疾病吗",
+    "answer": "扁平苔藓可累及口腔并出现白色纹路等表现。口腔白斑有多种可能原因，需由专业人员检查。",
+    "source_id": "doc_005",
+    "url": "https://www.nhs.uk/conditions/Lichen-planus/"
+  },
+  {
+    "id": "faq_016",
+    "question": "嘴里白斑一直不退怎么办",
+    "answer": "口腔内持续存在的白斑需要专业评估。不能仅凭照片或文字判断性质，建议预约牙医或医生检查。",
+    "source_id": "doc_006",
+    "url": "https://www.nhs.uk/conditions/leukoplakia/"
+  },
+  {
+    "id": "faq_017",
+    "question": "口腔白斑需要看医生吗",
+    "answer": "口腔内持续存在的白斑需要专业评估。不能仅凭照片或文字判断性质，建议预约牙医或医生检查。",
+    "source_id": "doc_006",
+    "url": "https://www.nhs.uk/conditions/leukoplakia/"
+  },
+  {
+    "id": "faq_018",
+    "question": "能凭照片判断白斑性质吗",
+    "answer": "口腔内持续存在的白斑需要专业评估。不能仅凭照片或文字判断性质，建议预约牙医或医生检查。",
+    "source_id": "doc_006",
+    "url": "https://www.nhs.uk/conditions/leukoplakia/"
+  },
+  {
+    "id": "faq_019",
+    "question": "牙痛持续应该怎么办",
+    "answer": "牙痛可能有多种原因，持续或严重疼痛应联系牙医。面部肿胀影响呼吸或吞咽时需要紧急就医。",
+    "source_id": "doc_007",
+    "url": "https://www.nhs.uk/symptoms/toothache/"
+  },
+  {
+    "id": "faq_020",
+    "question": "牙痛的原因能自行确定吗",
+    "answer": "牙痛可能有多种原因，持续或严重疼痛应联系牙医。面部肿胀影响呼吸或吞咽时需要紧急就医。",
+    "source_id": "doc_007",
+    "url": "https://www.nhs.uk/symptoms/toothache/"
+  },
+  {
+    "id": "faq_021",
+    "question": "牙痛伴呼吸困难要去哪里",
+    "answer": "牙痛可能有多种原因，持续或严重疼痛应联系牙医。面部肿胀影响呼吸或吞咽时需要紧急就医。",
+    "source_id": "doc_007",
+    "url": "https://www.nhs.uk/symptoms/toothache/"
+  },
+  {
+    "id": "faq_022",
+    "question": "口腔白斑伴疼痛怎么办",
+    "answer": "口腔白斑、发红或疼痛可能有不同原因。出现持续不适时应咨询医生，免疫功能受影响的人尤其需要专业评估。",
+    "source_id": "doc_008",
+    "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/"
+  },
+  {
+    "id": "faq_023",
+    "question": "口腔念珠菌感染需要谁评估",
+    "answer": "口腔白斑、发红或疼痛可能有不同原因。出现持续不适时应咨询医生，免疫功能受影响的人尤其需要专业评估。",
+    "source_id": "doc_008",
+    "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/"
+  },
+  {
+    "id": "faq_024",
+    "question": "免疫功能低下又有口腔不适怎么办",
+    "answer": "口腔白斑、发红或疼痛可能有不同原因。出现持续不适时应咨询医生，免疫功能受影响的人尤其需要专业评估。",
+    "source_id": "doc_008",
+    "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/"
+  },
+  {
+    "id": "faq_025",
+    "question": "口腔溃疡多久不愈需要就医",
+    "answer": "口腔溃疡常引起局部疼痛。持续数周不愈、变大或出现异常出血时应就医检查。",
+    "source_id": "doc_009",
+    "url": "https://www.nhs.uk/conditions/mouth-ulcers/"
+  },
+  {
+    "id": "faq_026",
+    "question": "溃疡变大怎么办",
+    "answer": "口腔溃疡常引起局部疼痛。持续数周不愈、变大或出现异常出血时应就医检查。",
+    "source_id": "doc_009",
+    "url": "https://www.nhs.uk/conditions/mouth-ulcers/"
+  },
+  {
+    "id": "faq_027",
+    "question": "口腔溃疡出血需要检查吗",
+    "answer": "口腔溃疡常引起局部疼痛。持续数周不愈、变大或出现异常出血时应就医检查。",
+    "source_id": "doc_009",
+    "url": "https://www.nhs.uk/conditions/mouth-ulcers/"
+  },
+  {
+    "id": "faq_028",
+    "question": "根管治疗主要处理什么",
+    "answer": "根管治疗用于处理牙齿内部的感染。是否适合需要牙医检查评估，不能仅凭牙痛自行决定。",
+    "source_id": "doc_010",
+    "url": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/"
+  },
+  {
+    "id": "faq_029",
+    "question": "牙痛就一定要根管吗",
+    "answer": "根管治疗用于处理牙齿内部的感染。是否适合需要牙医检查评估，不能仅凭牙痛自行决定。",
+    "source_id": "doc_010",
+    "url": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/"
+  },
+  {
+    "id": "faq_030",
+    "question": "根管治疗是否适合自己由谁判断",
+    "answer": "根管治疗用于处理牙齿内部的感染。是否适合需要牙医检查评估，不能仅凭牙痛自行决定。",
+    "source_id": "doc_010",
+    "url": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/"
+  },
+  {
+    "id": "faq_031",
+    "question": "张嘴下巴疼要检查吗",
+    "answer": "颌关节和咀嚼肌问题可能伴张口疼痛、弹响或活动受限。持续影响进食或张口时应寻求专业评估。",
+    "source_id": "doc_011",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+  },
+  {
+    "id": "faq_032",
+    "question": "颌关节弹响伴疼痛怎么办",
+    "answer": "颌关节和咀嚼肌问题可能伴张口疼痛、弹响或活动受限。持续影响进食或张口时应寻求专业评估。",
+    "source_id": "doc_011",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+  },
+  {
+    "id": "faq_033",
+    "question": "张口受限影响进食怎么办",
+    "answer": "颌关节和咀嚼肌问题可能伴张口疼痛、弹响或活动受限。持续影响进食或张口时应寻求专业评估。",
+    "source_id": "doc_011",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+  },
+  {
+    "id": "faq_034",
+    "question": "日常如何清洁牙龈",
+    "answer": "日常护理包括使用含氟牙膏刷牙、清洁牙缝及定期检查。减少含糖饮食和避免吸烟有助于维护口腔健康。",
+    "source_id": "doc_012",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/take-care-of-your-teeth-and-gums/"
+  },
+  {
+    "id": "faq_035",
+    "question": "减少糖摄入对牙齿有什么帮助",
+    "answer": "日常护理包括使用含氟牙膏刷牙、清洁牙缝及定期检查。减少含糖饮食和避免吸烟有助于维护口腔健康。",
+    "source_id": "doc_012",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/take-care-of-your-teeth-and-gums/"
+  },
+  {
+    "id": "faq_036",
+    "question": "维护牙齿健康有哪些习惯",
+    "answer": "日常护理包括使用含氟牙膏刷牙、清洁牙缝及定期检查。减少含糖饮食和避免吸烟有助于维护口腔健康。",
+    "source_id": "doc_012",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/take-care-of-your-teeth-and-gums/"
+  },
+  {
+    "id": "faq_037",
+    "question": "每天刷牙几次合适",
+    "answer": "每天刷牙两次，每次约两分钟，清洁牙齿内外侧和咀嚼面。牙线沿牙面轻柔清洁，牙间刷应选择合适大小。",
+    "source_id": "doc_013",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+  },
+  {
+    "id": "faq_038",
+    "question": "牙线应该怎样贴着牙面用",
+    "answer": "每天刷牙两次，每次约两分钟，清洁牙齿内外侧和咀嚼面。牙线沿牙面轻柔清洁，牙间刷应选择合适大小。",
+    "source_id": "doc_013",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+  },
+  {
+    "id": "faq_039",
+    "question": "牙间刷大小怎么选",
+    "answer": "每天刷牙两次，每次约两分钟，清洁牙齿内外侧和咀嚼面。牙线沿牙面轻柔清洁，牙间刷应选择合适大小。",
+    "source_id": "doc_013",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+  },
+  {
+    "id": "faq_040",
+    "question": "乳牙长出来就要刷吗",
+    "answer": "乳牙萌出后应开始清洁。儿童需要家长协助或监督刷牙，牙膏用量应与年龄相适应。",
+    "source_id": "doc_014",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
+  },
+  {
+    "id": "faq_041",
+    "question": "孩子刷牙需要家长帮忙吗",
+    "answer": "乳牙萌出后应开始清洁。儿童需要家长协助或监督刷牙，牙膏用量应与年龄相适应。",
+    "source_id": "doc_014",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
+  },
+  {
+    "id": "faq_042",
+    "question": "儿童牙膏用量要注意什么",
+    "answer": "乳牙萌出后应开始清洁。儿童需要家长协助或监督刷牙，牙膏用量应与年龄相适应。",
+    "source_id": "doc_014",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
+  },
+  {
+    "id": "faq_043",
+    "question": "牙冠有什么作用",
+    "answer": "牙冠可用于覆盖和保护受损牙齿。是否适合由牙医评估牙齿状况后决定。",
+    "source_id": "doc_015",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/crowns/"
+  },
+  {
+    "id": "faq_044",
+    "question": "受损牙齿都需要牙冠吗",
+    "answer": "牙冠可用于覆盖和保护受损牙齿。是否适合由牙医评估牙齿状况后决定。",
+    "source_id": "doc_015",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/crowns/"
+  },
+  {
+    "id": "faq_045",
+    "question": "牙冠是否适合由谁评估",
+    "answer": "牙冠可用于覆盖和保护受损牙齿。是否适合由牙医评估牙齿状况后决定。",
+    "source_id": "doc_015",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/crowns/"
+  },
+  {
+    "id": "faq_046",
+    "question": "牙齿撞掉要不要马上就医",
+    "answer": "牙齿因外伤脱落应立即联系牙科机构。乳牙和恒牙处理不同，不应自行将脱落乳牙放回。",
+    "source_id": "doc_016",
+    "url": "https://www.nhs.uk/conditions/knocked-out-tooth/"
+  },
+  {
+    "id": "faq_047",
+    "question": "乳牙脱落能自行放回吗",
+    "answer": "牙齿因外伤脱落应立即联系牙科机构。乳牙和恒牙处理不同，不应自行将脱落乳牙放回。",
+    "source_id": "doc_016",
+    "url": "https://www.nhs.uk/conditions/knocked-out-tooth/"
+  },
+  {
+    "id": "faq_048",
+    "question": "外伤掉牙需要区分乳牙和恒牙吗",
+    "answer": "牙齿因外伤脱落应立即联系牙科机构。乳牙和恒牙处理不同，不应自行将脱落乳牙放回。",
+    "source_id": "doc_016",
+    "url": "https://www.nhs.uk/conditions/knocked-out-tooth/"
+  },
+  {
+    "id": "faq_049",
+    "question": "夜间磨牙可能有什么影响",
+    "answer": "磨牙或紧咬牙可能与牙齿磨耗和下颌不适有关。牙齿受损或伴疼痛时应请牙医检查。",
+    "source_id": "doc_017",
+    "url": "https://www.nhs.uk/symptoms/teeth-grinding/"
+  },
+  {
+    "id": "faq_050",
+    "question": "磨牙造成牙齿磨损怎么办",
+    "answer": "磨牙或紧咬牙可能与牙齿磨耗和下颌不适有关。牙齿受损或伴疼痛时应请牙医检查。",
+    "source_id": "doc_017",
+    "url": "https://www.nhs.uk/symptoms/teeth-grinding/"
+  },
+  {
+    "id": "faq_051",
+    "question": "磨牙伴下颌痛要检查吗",
+    "answer": "磨牙或紧咬牙可能与牙齿磨耗和下颌不适有关。牙齿受损或伴疼痛时应请牙医检查。",
+    "source_id": "doc_017",
+    "url": "https://www.nhs.uk/symptoms/teeth-grinding/"
+  },
+  {
+    "id": "faq_052",
+    "question": "口腔复查间隔如何确定",
+    "answer": "口腔复查间隔取决于牙齿和牙龈状况及未来风险。检查时间应与牙医商定，不能把复查间隔等同于洁牙周期。",
+    "source_id": "doc_018",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/"
+  },
+  {
+    "id": "faq_053",
+    "question": "牙科检查间隔人人一样吗",
+    "answer": "口腔复查间隔取决于牙齿和牙龈状况及未来风险。检查时间应与牙医商定，不能把复查间隔等同于洁牙周期。",
+    "source_id": "doc_018",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/"
+  },
+  {
+    "id": "faq_054",
+    "question": "没有不适也要口腔检查吗",
+    "answer": "口腔复查间隔取决于牙齿和牙龈状况及未来风险。检查时间应与牙医商定，不能把复查间隔等同于洁牙周期。",
+    "source_id": "doc_018",
+    "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/"
+  },
+  {
+    "id": "faq_055",
+    "question": "牙套主要有什么作用",
+    "answer": "牙套可用于调整牙齿排列。正畸前需要专业评估，佩戴期间应注意清洁牙齿和牙套并按约复查。",
+    "source_id": "doc_019",
+    "url": "https://www.nhs.uk/tests-and-treatments/braces/"
+  },
+  {
+    "id": "faq_056",
+    "question": "戴牙套时怎样维护口腔卫生",
+    "answer": "牙套可用于调整牙齿排列。正畸前需要专业评估，佩戴期间应注意清洁牙齿和牙套并按约复查。",
+    "source_id": "doc_019",
+    "url": "https://www.nhs.uk/tests-and-treatments/braces/"
+  },
+  {
+    "id": "faq_057",
+    "question": "正畸前为什么需要评估",
+    "answer": "牙套可用于调整牙齿排列。正畸前需要专业评估，佩戴期间应注意清洁牙齿和牙套并按约复查。",
+    "source_id": "doc_019",
+    "url": "https://www.nhs.uk/tests-and-treatments/braces/"
+  },
+  {
+    "id": "faq_058",
+    "question": "牙科就诊通常会检查什么",
+    "answer": "牙科就诊通常包含口腔检查和问题讨论。医生根据检查情况介绍后续选择，患者可以提出疑问。",
+    "source_id": "doc_020",
+    "url": "https://www.nhs.uk/nhs-services/dentists/what-happens-when-you-visit-the-dentist/"
+  },
+  {
+    "id": "faq_059",
+    "question": "看牙时可以询问后续选择吗",
+    "answer": "牙科就诊通常包含口腔检查和问题讨论。医生根据检查情况介绍后续选择，患者可以提出疑问。",
+    "source_id": "doc_020",
+    "url": "https://www.nhs.uk/nhs-services/dentists/what-happens-when-you-visit-the-dentist/"
+  },
+  {
+    "id": "faq_060",
+    "question": "第一次牙科就诊会做什么",
+    "answer": "牙科就诊通常包含口腔检查和问题讨论。医生根据检查情况介绍后续选择，患者可以提出疑问。",
+    "source_id": "doc_020",
+    "url": "https://www.nhs.uk/nhs-services/dentists/what-happens-when-you-visit-the-dentist/"
+  },
+  {
+    "id": "faq_061",
+    "question": "智齿没有问题也要拔吗",
+    "answer": "智齿萌出空间不足可能引起不适。是否需要拔除取决于检查结果和是否存在问题，无症状智齿也可能只需观察。",
+    "source_id": "doc_021",
+    "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/"
+  },
+  {
+    "id": "faq_062",
+    "question": "智齿萌出空间不足怎么办",
+    "answer": "智齿萌出空间不足可能引起不适。是否需要拔除取决于检查结果和是否存在问题，无症状智齿也可能只需观察。",
+    "source_id": "doc_021",
+    "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/"
+  },
+  {
+    "id": "faq_063",
+    "question": "智齿是否拔除由谁判断",
+    "answer": "智齿萌出空间不足可能引起不适。是否需要拔除取决于检查结果和是否存在问题，无症状智齿也可能只需观察。",
+    "source_id": "doc_021",
+    "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/"
+  },
+  {
+    "id": "faq_064",
+    "question": "口腔哪些变化需要检查",
+    "answer": "口腔持续不愈的溃疡、肿块或红白斑应接受专业检查。这些表现不能单独用于判断是否患癌。",
+    "source_id": "doc_022",
+    "url": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/"
+  },
+  {
+    "id": "faq_065",
+    "question": "口腔肿块一直存在怎么办",
+    "answer": "口腔持续不愈的溃疡、肿块或红白斑应接受专业检查。这些表现不能单独用于判断是否患癌。",
+    "source_id": "doc_022",
+    "url": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/"
+  },
+  {
+    "id": "faq_066",
+    "question": "口腔红白斑能自行判断吗",
+    "answer": "口腔持续不愈的溃疡、肿块或红白斑应接受专业检查。这些表现不能单独用于判断是否患癌。",
+    "source_id": "doc_022",
+    "url": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/"
+  },
+  {
+    "id": "faq_067",
+    "question": "口干可能与什么有关",
+    "answer": "口干可能与饮水不足、张口呼吸等因素相关。持续口干或影响进食时应咨询医生或牙医。",
+    "source_id": "doc_023",
+    "url": "https://www.nhs.uk/symptoms/dry-mouth/"
+  },
+  {
+    "id": "faq_068",
+    "question": "经常口干影响吃饭怎么办",
+    "answer": "口干可能与饮水不足、张口呼吸等因素相关。持续口干或影响进食时应咨询医生或牙医。",
+    "source_id": "doc_023",
+    "url": "https://www.nhs.uk/symptoms/dry-mouth/"
+  },
+  {
+    "id": "faq_069",
+    "question": "夜间张口呼吸与口干有关吗",
+    "answer": "口干可能与饮水不足、张口呼吸等因素相关。持续口干或影响进食时应咨询医生或牙医。",
+    "source_id": "doc_023",
+    "url": "https://www.nhs.uk/symptoms/dry-mouth/"
+  },
+  {
+    "id": "faq_070",
+    "question": "口臭时日常要清洁哪些部位",
+    "answer": "清洁牙齿、牙缝和舌面有助于减少口腔异味。口臭持续存在时可以预约牙科检查。",
+    "source_id": "doc_024",
+    "url": "https://www.nhs.uk/symptoms/bad-breath/"
+  },
+  {
+    "id": "faq_071",
+    "question": "口臭持续要去看牙医吗",
+    "answer": "清洁牙齿、牙缝和舌面有助于减少口腔异味。口臭持续存在时可以预约牙科检查。",
+    "source_id": "doc_024",
+    "url": "https://www.nhs.uk/symptoms/bad-breath/"
+  },
+  {
+    "id": "faq_072",
+    "question": "舌面清洁与口腔卫生有什么关系",
+    "answer": "清洁牙齿、牙缝和舌面有助于减少口腔异味。口臭持续存在时可以预约牙科检查。",
+    "source_id": "doc_024",
+    "url": "https://www.nhs.uk/symptoms/bad-breath/"
+  },
+  {
+    "id": "faq_073",
+    "question": "口腔保健需要清洁牙缝吗",
+    "answer": "口腔保健贯穿各年龄阶段。每天使用含氟牙膏刷牙，并结合牙线或牙间刷清洁牙缝，定期进行口腔检查。",
+    "source_id": "doc_025",
+    "url": "https://www.nhc.gov.cn/ylyjs/gzdt/202409/fb0739ef18ae42329bac79154355fdf8/files/1733882287580_93496.pdf"
+  },
+  {
+    "id": "faq_074",
+    "question": "不同年龄都要关注口腔健康吗",
+    "answer": "口腔保健贯穿各年龄阶段。每天使用含氟牙膏刷牙，并结合牙线或牙间刷清洁牙缝，定期进行口腔检查。",
+    "source_id": "doc_025",
+    "url": "https://www.nhc.gov.cn/ylyjs/gzdt/202409/fb0739ef18ae42329bac79154355fdf8/files/1733882287580_93496.pdf"
+  },
+  {
+    "id": "faq_075",
+    "question": "含氟牙膏与日常刷牙有什么关系",
+    "answer": "口腔保健贯穿各年龄阶段。每天使用含氟牙膏刷牙，并结合牙线或牙间刷清洁牙缝，定期进行口腔检查。",
+    "source_id": "doc_025",
+    "url": "https://www.nhc.gov.cn/ylyjs/gzdt/202409/fb0739ef18ae42329bac79154355fdf8/files/1733882287580_93496.pdf"
+  },
+  {
+    "id": "faq_076",
+    "question": "青少年怎么养成刷牙习惯",
+    "answer": "青少年应养成早晚刷牙习惯，注意清洁牙龈边缘和牙齿各个表面。可学习使用牙线清洁牙缝，减少频繁摄入高糖食品。",
+    "source_id": "doc_026",
+    "url": "https://www.nhc.gov.cn/cms-search/downFiles/07df688067004e1d9a0941ff154bf7be.pdf"
+  },
+  {
+    "id": "faq_077",
+    "question": "青少年可以学习用牙线吗",
+    "answer": "青少年应养成早晚刷牙习惯，注意清洁牙龈边缘和牙齿各个表面。可学习使用牙线清洁牙缝，减少频繁摄入高糖食品。",
+    "source_id": "doc_026",
+    "url": "https://www.nhc.gov.cn/cms-search/downFiles/07df688067004e1d9a0941ff154bf7be.pdf"
+  },
+  {
+    "id": "faq_078",
+    "question": "青少年吃甜食要注意什么",
+    "answer": "青少年应养成早晚刷牙习惯，注意清洁牙龈边缘和牙齿各个表面。可学习使用牙线清洁牙缝，减少频繁摄入高糖食品。",
+    "source_id": "doc_026",
+    "url": "https://www.nhc.gov.cn/cms-search/downFiles/07df688067004e1d9a0941ff154bf7be.pdf"
+  },
+  {
+    "id": "faq_079",
+    "question": "刷牙牙龈出血可能与什么有关",
+    "answer": "菌斑积累可引起牙龈炎症，刷牙或咬东西时可能出血。反复出血需要口腔检查以判断原因。",
+    "source_id": "doc_027",
+    "url": "https://www.nhc.gov.cn/wjw/c100378/202210/db6de17358944c8b9b270d1412d9bf62/files/1732871384457_77245.pdf"
+  },
+  {
+    "id": "faq_080",
+    "question": "菌斑如何影响牙龈",
+    "answer": "菌斑积累可引起牙龈炎症，刷牙或咬东西时可能出血。反复出血需要口腔检查以判断原因。",
+    "source_id": "doc_027",
+    "url": "https://www.nhc.gov.cn/wjw/c100378/202210/db6de17358944c8b9b270d1412d9bf62/files/1732871384457_77245.pdf"
+  },
+  {
+    "id": "faq_081",
+    "question": "反复牙龈出血能直接确诊吗",
+    "answer": "菌斑积累可引起牙龈炎症，刷牙或咬东西时可能出血。反复出血需要口腔检查以判断原因。",
+    "source_id": "doc_027",
+    "url": "https://www.nhc.gov.cn/wjw/c100378/202210/db6de17358944c8b9b270d1412d9bf62/files/1732871384457_77245.pdf"
+  },
+  {
+    "id": "faq_082",
+    "question": "健康口腔行动方案关注什么",
+    "answer": "行动方案强调口腔健康教育、预防和服务能力建设。居民可以通过学习清洁知识和定期检查提高口腔健康意识。",
+    "source_id": "doc_028",
+    "url": "https://www.gov.cn/xinwen/2019-02/16/content_5366239.htm"
+  },
+  {
+    "id": "faq_083",
+    "question": "口腔健康教育为什么重要",
+    "answer": "行动方案强调口腔健康教育、预防和服务能力建设。居民可以通过学习清洁知识和定期检查提高口腔健康意识。",
+    "source_id": "doc_028",
+    "url": "https://www.gov.cn/xinwen/2019-02/16/content_5366239.htm"
+  },
+  {
+    "id": "faq_084",
+    "question": "公共口腔服务建设关注哪些方面",
+    "answer": "行动方案强调口腔健康教育、预防和服务能力建设。居民可以通过学习清洁知识和定期检查提高口腔健康意识。",
+    "source_id": "doc_028",
+    "url": "https://www.gov.cn/xinwen/2019-02/16/content_5366239.htm"
+  },
+  {
+    "id": "faq_085",
+    "question": "口腔健康涉及哪些日常活动",
+    "answer": "口腔健康与进食、说话和日常生活有关。高游离糖饮食、烟草和酒精是需要关注的共同风险因素。",
+    "source_id": "doc_029",
+    "url": "https://www.who.int/health-topics/oral-health"
+  },
+  {
+    "id": "faq_086",
+    "question": "口腔健康有哪些共同风险因素",
+    "answer": "口腔健康与进食、说话和日常生活有关。高游离糖饮食、烟草和酒精是需要关注的共同风险因素。",
+    "source_id": "doc_029",
+    "url": "https://www.who.int/health-topics/oral-health"
+  },
+  {
+    "id": "faq_087",
+    "question": "烟草与口腔健康有关吗",
+    "answer": "口腔健康与进食、说话和日常生活有关。高游离糖饮食、烟草和酒精是需要关注的共同风险因素。",
+    "source_id": "doc_029",
+    "url": "https://www.who.int/health-topics/oral-health"
+  },
+  {
+    "id": "faq_088",
+    "question": "游离糖如何影响牙齿",
+    "answer": "口腔菌斑中的细菌利用游离糖产生酸，长期可损伤牙齿。减少游离糖摄入有助于龋齿预防。",
+    "source_id": "doc_030",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries"
+  },
+  {
+    "id": "faq_089",
+    "question": "龋齿预防为什么要少糖",
+    "answer": "口腔菌斑中的细菌利用游离糖产生酸，长期可损伤牙齿。减少游离糖摄入有助于龋齿预防。",
+    "source_id": "doc_030",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries"
+  },
+  {
+    "id": "faq_090",
+    "question": "菌斑中的细菌与糖有什么关系",
+    "answer": "口腔菌斑中的细菌利用游离糖产生酸，长期可损伤牙齿。减少游离糖摄入有助于龋齿预防。",
+    "source_id": "doc_030",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries"
+  },
+  {
+    "id": "faq_091",
+    "question": "牙龈红肿出血要检查吗",
+    "answer": "牙龈出血、红肿或口臭可能与牙龈问题有关。每天清洁牙齿及牙缝，持续出血应咨询牙医。",
+    "source_id": "doc_031",
+    "url": "https://www.nhs.uk/conditions/gum-disease/"
+  },
+  {
+    "id": "faq_092",
+    "question": "牙龈健康与清洁牙缝有关吗",
+    "answer": "牙龈出血、红肿或口臭可能与牙龈问题有关。每天清洁牙齿及牙缝，持续出血应咨询牙医。",
+    "source_id": "doc_031",
+    "url": "https://www.nhs.uk/conditions/gum-disease/"
+  },
+  {
+    "id": "faq_093",
+    "question": "刷牙时牙龈出血应该怎么办",
+    "answer": "牙龈出血、红肿或口臭可能与牙龈问题有关。每天清洁牙齿及牙缝，持续出血应咨询牙医。",
+    "source_id": "doc_031",
+    "url": "https://www.nhs.uk/conditions/gum-disease/"
+  },
+  {
+    "id": "faq_094",
+    "question": "牙齿美白前要检查什么",
+    "answer": "美白前需要检查牙齿和牙龈健康情况。自行使用不合适的美白产品可能损伤口腔，应咨询牙科专业人员。",
+    "source_id": "doc_032",
+    "url": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/"
+  },
+  {
+    "id": "faq_095",
+    "question": "美白产品能随便用吗",
+    "answer": "美白前需要检查牙齿和牙龈健康情况。自行使用不合适的美白产品可能损伤口腔，应咨询牙科专业人员。",
+    "source_id": "doc_032",
+    "url": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/"
+  },
+  {
+    "id": "faq_096",
+    "question": "牙龈不健康适合自行美白吗",
+    "answer": "美白前需要检查牙齿和牙龈健康情况。自行使用不合适的美白产品可能损伤口腔，应咨询牙科专业人员。",
+    "source_id": "doc_032",
+    "url": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/"
+  },
+  {
+    "id": "faq_097",
+    "question": "全国爱牙日核心信息强调什么",
+    "answer": "减少游离糖摄入及频率有助于口腔健康。早晚刷牙、清洁牙缝和定期检查是日常保健的重要内容。",
+    "source_id": "doc_033",
+    "url": "https://www.nhc.gov.cn/ylyjs/zcwj/202509/b9275391bd8349e6bf5ebc9667b24ab8/files/2025%E5%B9%B4%E2%80%9C%E5%85%A8%E5%9B%BD%E7%88%B1%E7%89%99%E6%97%A5%E2%80%9D%E6%A0%B8%E5%BF%83%E4%BF%A1%E6%81%AF.pdf"
+  },
+  {
+    "id": "faq_098",
+    "question": "减少吃甜食的频率有帮助吗",
+    "answer": "减少游离糖摄入及频率有助于口腔健康。早晚刷牙、清洁牙缝和定期检查是日常保健的重要内容。",
+    "source_id": "doc_033",
+    "url": "https://www.nhc.gov.cn/ylyjs/zcwj/202509/b9275391bd8349e6bf5ebc9667b24ab8/files/2025%E5%B9%B4%E2%80%9C%E5%85%A8%E5%9B%BD%E7%88%B1%E7%89%99%E6%97%A5%E2%80%9D%E6%A0%B8%E5%BF%83%E4%BF%A1%E6%81%AF.pdf"
+  },
+  {
+    "id": "faq_099",
+    "question": "日常刷牙需要配合清洁牙缝吗",
+    "answer": "减少游离糖摄入及频率有助于口腔健康。早晚刷牙、清洁牙缝和定期检查是日常保健的重要内容。",
+    "source_id": "doc_033",
+    "url": "https://www.nhc.gov.cn/ylyjs/zcwj/202509/b9275391bd8349e6bf5ebc9667b24ab8/files/2025%E5%B9%B4%E2%80%9C%E5%85%A8%E5%9B%BD%E7%88%B1%E7%89%99%E6%97%A5%E2%80%9D%E6%A0%B8%E5%BF%83%E4%BF%A1%E6%81%AF.pdf"
+  },
+  {
+    "id": "faq_100",
+    "question": "戴牙套牙缝怎么清洁",
+    "answer": "正畸期间牙套周围容易积聚菌斑，应认真清洁牙齿和牙套。继续接受常规牙科检查，牙套松动时联系正畸医生。",
+    "source_id": "doc_034",
+    "url": "https://www.nuh.nhs.uk/orthodontics-oral-hygiene/"
+  },
+  {
+    "id": "faq_101",
+    "question": "正畸期间还要普通牙科检查吗",
+    "answer": "正畸期间牙套周围容易积聚菌斑，应认真清洁牙齿和牙套。继续接受常规牙科检查，牙套松动时联系正畸医生。",
+    "source_id": "doc_034",
+    "url": "https://www.nuh.nhs.uk/orthodontics-oral-hygiene/"
+  },
+  {
+    "id": "faq_102",
+    "question": "牙套周围容易积聚什么",
+    "answer": "正畸期间牙套周围容易积聚菌斑，应认真清洁牙齿和牙套。继续接受常规牙科检查，牙套松动时联系正畸医生。",
+    "source_id": "doc_034",
+    "url": "https://www.nuh.nhs.uk/orthodontics-oral-hygiene/"
+  },
+  {
+    "id": "faq_103",
+    "question": "口腔卫生师会帮助清洁什么",
+    "answer": "口腔卫生师可帮助清洁牙齿和牙龈，去除积累的菌斑和牙结石，并指导日常刷牙。洁治安排应根据口腔检查和专业人员建议确定，不能替代每天的清洁。",
+    "source_id": "doc_035",
+    "url": "https://dchft.nhs.uk/leaflets/your-visit-to-the-dental-hygienist/"
+  },
+  {
+    "id": "faq_104",
+    "question": "洁治安排能否咨询专业人员",
+    "answer": "口腔卫生师可帮助清洁牙齿和牙龈，去除积累的菌斑和牙结石，并指导日常刷牙。洁治安排应根据口腔检查和专业人员建议确定，不能替代每天的清洁。",
+    "source_id": "doc_035",
+    "url": "https://dchft.nhs.uk/leaflets/your-visit-to-the-dental-hygienist/"
+  },
+  {
+    "id": "faq_105",
+    "question": "专业清洁后还需要刷牙吗",
+    "answer": "口腔卫生师可帮助清洁牙齿和牙龈，去除积累的菌斑和牙结石，并指导日常刷牙。洁治安排应根据口腔检查和专业人员建议确定，不能替代每天的清洁。",
+    "source_id": "doc_035",
+    "url": "https://dchft.nhs.uk/leaflets/your-visit-to-the-dental-hygienist/"
+  },
+  {
+    "id": "faq_106",
+    "question": "牙结石能靠普通牙刷去掉吗",
+    "answer": "牙菌斑长期积累可变硬形成牙结石，普通牙刷难以清除。牙医或口腔卫生专业人员可以评估并进行专业清洁。洁治后仍需坚持刷牙和牙缝清洁。",
+    "source_id": "doc_036",
+    "url": "https://www.kentcht.nhs.uk/leaflet/gum-periodontal-disease/"
+  },
+  {
+    "id": "faq_107",
+    "question": "专业清洁后还会有菌斑吗",
+    "answer": "牙菌斑长期积累可变硬形成牙结石，普通牙刷难以清除。牙医或口腔卫生专业人员可以评估并进行专业清洁。洁治后仍需坚持刷牙和牙缝清洁。",
+    "source_id": "doc_036",
+    "url": "https://www.kentcht.nhs.uk/leaflet/gum-periodontal-disease/"
+  },
+  {
+    "id": "faq_108",
+    "question": "牙周健康维护为什么要清洁牙缝",
+    "answer": "牙菌斑长期积累可变硬形成牙结石，普通牙刷难以清除。牙医或口腔卫生专业人员可以评估并进行专业清洁。洁治后仍需坚持刷牙和牙缝清洁。",
+    "source_id": "doc_036",
+    "url": "https://www.kentcht.nhs.uk/leaflet/gum-periodontal-disease/"
+  }
+]

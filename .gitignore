@@ -5,7 +5,12 @@ __pycache__/
 .pytest_cache/
 .cache/
 .tmp/
+index/
 models/
-chroma_db/
+review_word/
+expand_*.py
 make_documents.py
+supplement_sources.py
+refine_retrieval.py
+faq_questions.py
 

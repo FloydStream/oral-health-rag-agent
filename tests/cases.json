@@ -1,0 +1,122 @@
+[
+  {
+    "question": "牙龈刷牙出血怎么办",
+    "expected_document_id": "doc_027"
+  },
+  {
+    "question": "每天刷牙几次",
+    "expected_document_id": "doc_013"
+  },
+  {
+    "question": "牙线怎么用",
+    "expected_document_id": "doc_013"
+  },
+  {
+    "question": "孩子什么时候开始刷牙",
+    "expected_document_id": "doc_014"
+  },
+  {
+    "question": "洁牙多久一次",
+    "expected_document_id": "doc_035"
+  },
+  {
+    "question": "牙套怎么清洁",
+    "expected_document_id": "doc_034"
+  },
+  {
+    "question": "正畸要检查什么",
+    "expected_document_id": "doc_019"
+  },
+  {
+    "question": "牙齿有洞是不是蛀牙",
+    "expected_document_id": "doc_002"
+  },
+  {
+    "question": "冷热刺激牙齿敏感",
+    "expected_document_id": "doc_002"
+  },
+  {
+    "question": "牙痛严重怎么办",
+    "expected_document_id": "doc_007"
+  },
+  {
+    "question": "脸肿发烧牙痛",
+    "expected_document_id": "doc_001"
+  },
+  {
+    "question": "牙齿撞掉了",
+    "expected_document_id": "doc_016"
+  },
+  {
+    "question": "口腔溃疡不愈合",
+    "expected_document_id": "doc_009"
+  },
+  {
+    "question": "嘴里白斑怎么办",
+    "expected_document_id": "doc_006"
+  },
+  {
+    "question": "口腔癌有哪些警示症状",
+    "expected_document_id": "doc_022"
+  },
+  {
+    "question": "嘴巴总是很干",
+    "expected_document_id": "doc_023"
+  },
+  {
+    "question": "口臭怎么清洁",
+    "expected_document_id": "doc_024"
+  },
+  {
+    "question": "晚上磨牙牙齿磨损",
+    "expected_document_id": "doc_017"
+  },
+  {
+    "question": "智齿不疼需要拔吗",
+    "expected_document_id": "doc_021"
+  },
+  {
+    "question": "张嘴下巴关节疼",
+    "expected_document_id": "doc_011"
+  },
+  {
+    "question": "什么是根管治疗",
+    "expected_document_id": "doc_010"
+  },
+  {
+    "question": "牙冠有什么作用",
+    "expected_document_id": "doc_015"
+  },
+  {
+    "question": "假牙怎么清洁",
+    "expected_document_id": "doc_004"
+  },
+  {
+    "question": "牙科检查流程",
+    "expected_document_id": "doc_020"
+  },
+  {
+    "question": "少吃糖能预防龋齿吗",
+    "expected_document_id": "doc_030"
+  },
+  {
+    "question": "口腔健康有哪些风险因素",
+    "expected_document_id": "doc_029"
+  },
+  {
+    "question": "刷牙后牙龈出血",
+    "expected_document_id": "doc_031"
+  },
+  {
+    "question": "青少年用牙线",
+    "expected_document_id": "doc_026"
+  },
+  {
+    "question": "口腔健康行动方案",
+    "expected_document_id": "doc_028"
+  },
+  {
+    "question": "牙齿美白要注意什么",
+    "expected_document_id": "doc_032"
+  }
+]

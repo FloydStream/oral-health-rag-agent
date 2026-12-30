@@ -1,11 +1,16 @@
 .git
 .env
 .venv
-__pycache__
-.pytest_cache
 .cache
 .tmp
-models
-chroma_db
+index
+__pycache__
+.pytest_cache
+review_word
+*.pyc
+expand_*.py
 make_documents.py
+supplement_sources.py
+refine_retrieval.py
+faq_questions.py
 
