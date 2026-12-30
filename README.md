@@ -15,9 +15,13 @@
 ## 本地运行
 
 ~~~powershell
+Set-Location E:\CodexProjects\oral-health-rag-agent
+New-Item -ItemType Directory -Force .tmp | Out-Null
+$env:TEMP = (Resolve-Path .tmp).Path
+$env:TMP = $env:TEMP
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-Copy-Item .env.example .env
+.\.venv\Scripts\python.exe -m pip install --no-cache-dir -r requirements.txt
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 .\.venv\Scripts\python.exe build_kb.py
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ~~~
@@ -34,7 +38,7 @@ data/sources.json 保存资料名称、机构、链接、章节及中文摘要�
 docker compose up -d --build
 ~~~
 
-访问 http://localhost:8501 。容器首次启动构建索引。Docker Desktop 的镜像存储位置取决于其配置。
+访问 http://localhost:8501 。容器首次启动构建索引。若需避免占用 C 盘，请先在 Docker Desktop 设置中将镜像存储位置配置到 E 盘，再构建镜像。
 
 ## 测试与评估
 
