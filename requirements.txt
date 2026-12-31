@@ -1,4 +1,4 @@
-streamlit>=1.40,<2
+streamlit==1.69.0
 numpy>=2,<3
-chromadb>=1,<2
-
+chromadb==1.0.20
+pyarrow==21.0.0

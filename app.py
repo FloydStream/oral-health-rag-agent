@@ -39,6 +39,8 @@ if q:
         else:
             text=result["answer"]
         st.session_state.booking=result["intent"]=="appointment"
+        if st.session_state.booking:
+            st.session_state.booking_service="正畸咨询" if any(w in q for w in ("正畸","牙套","矫正")) else "洁牙"
         if result["intent"] in ("knowledge","symptom","care"):
             st.session_state.last_question=result.get("resolved_query",q)[-600:]
         else:
@@ -54,7 +56,7 @@ if q:
 if st.session_state.booking:
     with st.form("booking_form"):
         st.subheader("模拟预约")
-        service=st.selectbox("项目",["洁牙","正畸咨询"])
+        service=st.selectbox("项目",["洁牙","正畸咨询"],index=1 if st.session_state.get("booking_service")=="正畸咨询" else 0)
         day=st.date_input("期望日期",min_value=date.today())
         period=st.selectbox("时段",["上午","下午"])
         confirm=st.form_submit_button("确认模拟预约")

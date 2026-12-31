@@ -1,10 +1,16 @@
 import unittest
+from unittest.mock import patch
+from llm import Settings
 from safety import check_safety
 from agent import identify_intent, run
 from tools import appointment_guidance
 from rag import search, load_sources
 
 class CoreTests(unittest.TestCase):
+    def setUp(self):
+        p=patch("llm.get_settings",return_value=Settings("","",""))
+        p.start()
+        self.addCleanup(p.stop)
     def test_red_flags(self):
         self.assertEqual(check_safety("脸肿还发烧")["level"],"urgent")
         self.assertEqual(check_safety("吞咽困难")["level"],"emergency")

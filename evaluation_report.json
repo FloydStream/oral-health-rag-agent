@@ -1,4 +1,5 @@
 {
+  "backend": "chroma",
   "total": 30,
   "hits": 27,
   "hit_at_5": 0.9,

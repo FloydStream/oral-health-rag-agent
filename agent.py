@@ -11,7 +11,7 @@ def identify_intent(question):
 
 def run(question, previous_question=None, use_model_routing=True):
     # 对简短追问补充上一轮问题，避免将预约等状态混入无关请求。
-    if previous_question and len(question)<=12 and any(w in question for w in ["那","多久","怎么","这个","呢"]):
+    if previous_question and len(question)<=12 and (question.startswith(("那","这个")) or question in ("多久一次呢","多久一次","怎么护理","怎么办","为什么呢")):
         question = previous_question[-600:] + "；追问：" + question
     # 追问合并后再次识别风险，例如先说脸肿，下一轮补充发烧。
     risk = check_safety(question)

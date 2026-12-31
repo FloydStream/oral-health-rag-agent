@@ -1,8 +1,14 @@
 import unittest
+from unittest.mock import patch
+from llm import Settings
 from agent import run
 from safety import check_safety
 
 class FollowupTests(unittest.TestCase):
+    def setUp(self):
+        p=patch("llm.get_settings",return_value=Settings("","",""))
+        p.start()
+        self.addCleanup(p.stop)
     def test_injury_bleeding(self):
         self.assertEqual(check_safety("牙被撞了，嘴里一直流血")["level"],"urgent")
     def test_severe_pain(self):
