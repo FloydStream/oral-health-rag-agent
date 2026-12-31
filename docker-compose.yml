@@ -10,4 +10,5 @@ services:
       ANONYMIZED_TELEMETRY: "FALSE"
     volumes:
       - ./index:/app/index
+      - ./logs:/app/logs
 

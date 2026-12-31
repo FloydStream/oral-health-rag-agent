@@ -15,3 +15,4 @@ refine_retrieval.py
 faq_questions.py
 
 answer_review.csv
+logs/

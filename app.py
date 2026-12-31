@@ -1,11 +1,11 @@
-import logging
+from project_logging import get_logger, log_result
 from datetime import date
 import streamlit as st
 from agent import run
 from answer import generate
 from tools import appointment_guidance
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+logger = get_logger()
 st.set_page_config(page_title="智能口腔健康咨询助手", page_icon="🦷")
 st.title("智能口腔健康咨询助手")
 st.info("本系统仅提供口腔健康科普与就医指引，不构成医疗诊断或治疗建议。出现严重或紧急症状时，请及时前往医疗机构就诊。")
@@ -47,11 +47,10 @@ if q:
             st.session_state.pop("last_question",None)
         st.session_state.messages.append({"role":"assistant","content":text,
             "evidence":evidence,"trace":result["trace"],"details":result.get("details",{})})
-        logging.info("intent=%s tools=%s evidence=%s",result["intent"],result["trace"],
-                     [(e["id"],e["similarity"]) for e in evidence])
+        log_result(logger, result)
     except (RuntimeError, ValueError, OSError) as exc:
         st.session_state.messages.append({"role":"assistant","content":"检索暂不可用，请先运行 python build_kb.py。"})
-        logging.warning("request failed: %s",type(exc).__name__)
+        logger.warning("request failed: %s",type(exc).__name__)
     st.rerun()
 if st.session_state.booking:
     with st.form("booking_form"):

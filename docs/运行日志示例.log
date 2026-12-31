@@ -1,0 +1,4 @@
+2026-12-31 09:53:31,895 INFO intent=symptom tools=['意图识别：symptom', '规则路由', '症状咨询', '知识检索', '口腔护理'] evidence=[('doc_031_0', 0.857), ('doc_027_0', 0.7792), ('doc_012_0', 0.3164), ('doc_036_0', 0.3108), ('doc_025_0', 0.2875)]
+2026-12-31 09:53:31,960 INFO intent=knowledge tools=['意图识别：knowledge', '规则路由', '知识检索'] evidence=[('doc_035_0', 0.9511), ('doc_036_0', 0.9474)]
+2026-12-31 09:53:31,960 INFO intent=safety tools=['安全规则'] evidence=[]
+2026-12-31 09:53:31,961 INFO intent=appointment tools=['意图识别：appointment', '规则路由', '预约指引'] evidence=[]
